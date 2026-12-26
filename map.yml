@@ -1,7 +1,5 @@
 map_name: world_war_ii_revised_variations
 games:
 - {game_name: Barbarossa, file_name: barbarossa.xml}
-- {game_name: World War II Revised LHTR, file_name: lhtr.xml}
 - {game_name: Six Army Free For All, file_name: six_army_free_for_all.xml}
 - {game_name: WWII Revised 7 powers by hoshi head, file_name: ww2v2_7p.xml}
-- {game_name: World War II Revised, file_name: ww2v2.xml}
